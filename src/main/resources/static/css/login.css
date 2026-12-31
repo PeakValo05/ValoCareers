@@ -221,6 +221,7 @@ form {
 }
 
 /* Email and password input styling */
+input[type="text"],
 input[type="email"],
 input[type="password"] {
     width: 100%;
@@ -234,12 +235,14 @@ input[type="password"] {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+input[type="text"]::placeholder,
 input[type="email"]::placeholder,
 input[type="password"]::placeholder {
     color: #999999;
 }
 
 /* Focus state - highlight with green glow */
+input[type="text"]:focus,
 input[type="email"]:focus,
 input[type="password"]:focus {
     outline: none;

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ValoCareers - Create Account</title>
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="logo-wrapper">
+                    <img src="/assets/ValoCareers Mountain V Logo.png" alt="ValoCareers Logo">
+                </div>
+
+                <h1>Your Next Opportunity<br><span class="accent-text">Starts Here.</span></h1>
+
+                <p class="hero-subtitle">Discover opportunities, organize your applications, and take control of your career journey.</p>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-search"></i>
+                        <h3>Find Jobs</h3>
+                        <p>Discover roles that fit your goals</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Track Applications</h3>
+                        <p>Manage and monitor your progress</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Career Analytics</h3>
+                        <p>Gain insights and improve your results</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="login-container">
+                <div class="login-header">
+                    <h2>Create Your Account</h2>
+                    <p>Join ValoCareers and take the next step in your career.</p>
+                </div>
+
+                <form action="/sign-up" method="post">
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="username" name="username" placeholder="Username" autocomplete="username" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="Email address" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" name="password" placeholder="Password" autocomplete="new-password" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-signin">Create Account</button>
+                </form>
+
+                <div class="login-footer">
+                    <p>Already have an account? <a href="/login">Sign in</a></p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
