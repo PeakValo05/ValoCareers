@@ -40,8 +40,17 @@ public class SecurityConfig {
                 .defaultSuccessUrl("/jobs", true)
                 .failureUrl("/login?error=true")
                 .permitAll()
+            )
+
+
+            .logout(logout -> logout
+                .logoutUrl("/logout")
+                .logoutSuccessUrl("/login?logout")
+                .permitAll()
             );
 
         return http.build();
     }
+
+        
 }

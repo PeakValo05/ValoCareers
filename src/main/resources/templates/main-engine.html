@@ -26,7 +26,12 @@
             <a href="#" class="d-flex align-items-center py-2 px-3 text-light text-decoration-none"><i class="fa-regular fa-user fa-fw" aria-hidden="true"></i>Profile</a>
             <hr>
             <a href="#" class="d-flex align-items-center py-2 px-3 text-light text-decoration-none"><i class="fa-solid fa-gear fa-fw" aria-hidden="true"></i>Settings</a>
-            <a href="/login" class="d-flex align-items-center py-2 px-3 text-light text-decoration-none"><i class="fa-solid fa-right-from-bracket fa-fw" aria-hidden="true"></i>Logout</a>
+           <form th:action="@{/logout}" method="post">
+               <button type="submit" class="d-flex align-items-center py-2 px-3 text-light text-decoration-none" style="background:none; border:none; padding:0;">
+                   <i class="fa-solid fa-right-from-bracket fa-fw" aria-hidden="true"></i>Logout
+               </button>
+                
+           </form>
         </nav>
         <!-- End of Navigation Links -->
     </section>

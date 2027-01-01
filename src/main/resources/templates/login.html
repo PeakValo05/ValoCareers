@@ -9,6 +9,25 @@
     <link rel="stylesheet" href="/css/login.css">
 </head>
 <body>
+
+
+    <div th:if="${param.logout}" class="alert-container">
+        <div class="alert-card alert alert-success" role="status" aria-live="polite">
+            <div class="alert-icon" aria-hidden="true">
+                <i class="fas fa-circle-check"></i>
+            </div>
+            <div class="alert-copy">
+                <strong>Logged out successfully</strong>
+                <span>You can sign back in whenever you're ready.</span>
+            </div>
+            <button type="button" class="alert-close" aria-label="Dismiss notification"
+                    onclick="this.closest('.alert-container').remove();">
+                <i class="fas fa-xmark"></i>
+            </button>
+        </div>
+    </div>
+
+
     <div class="login-wrapper">
         <!-- Left Hero Section -->
         <section class="hero-section">
