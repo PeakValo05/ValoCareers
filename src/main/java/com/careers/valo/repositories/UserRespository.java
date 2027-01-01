@@ -1,10 +1,10 @@
-package com.careers.valo.controllers.Repositories;
+package com.careers.valo.repositories;
 import java.util.Optional;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.careers.valo.controllers.models.UserModel;
+import com.careers.valo.models.UserModel;
 
 @Repository
 public interface UserRespository extends JpaRepository<UserModel, Long> {

@@ -1,4 +1,4 @@
-package com.careers.valo.controllers.models;
+package com.careers.valo.models;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

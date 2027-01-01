@@ -1,9 +1,9 @@
-package com.careers.valo.controllers.services;
+package com.careers.valo.services;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-import com.careers.valo.controllers.Repositories.UserRespository;
-import com.careers.valo.controllers.models.UserModel;
+import com.careers.valo.models.UserModel;
+import com.careers.valo.repositories.UserRespository;
 
 
 @Service

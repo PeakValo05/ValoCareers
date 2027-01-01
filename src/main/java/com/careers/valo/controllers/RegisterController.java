@@ -5,8 +5,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
 
-import com.careers.valo.controllers.models.UserModel;
-import com.careers.valo.controllers.services.UserService;
+import com.careers.valo.models.UserModel;
+import com.careers.valo.services.UserService;
 
 
 @Controller

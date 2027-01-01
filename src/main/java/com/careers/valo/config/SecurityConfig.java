@@ -1,4 +1,4 @@
-package com.careers.valo.controllers.config;
+package com.careers.valo.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -35,6 +35,10 @@ public class SecurityConfig {
             )
             .formLogin(form -> form
                 .loginPage("/login")
+                .usernameParameter("email")
+                .passwordParameter("password")
+                .defaultSuccessUrl("/jobs", true)
+                .failureUrl("/login?error=true")
                 .permitAll()
             );
 

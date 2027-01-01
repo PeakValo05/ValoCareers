@@ -1,0 +1,144 @@
+.side-nav {
+    width: 250px;
+    height: 100vh;
+    background: url("/assets/Minimalist Blue Mountain Peaks.png");
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    overflow-y: auto;
+    z-index: 1;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+    position: relative;
+}
+.logo {
+    padding-top: 20px;
+}
+
+.nav-links {
+    gap: 4px;
+    padding: 24px 0;
+}
+
+.nav-links a {
+    width: 85%;
+    gap: 0.75rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-links a:focus-visible {
+    outline: 2px solid #75df8e;
+    outline-offset: 2px;
+}
+
+.nav-links a[aria-current="page"] {
+    background-color: rgba(43, 149, 83, 0.45);
+}
+
+.nav-links hr {
+    width: 85%;
+    margin: 12px 0;
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.top-nav {
+    margin-left: 250px;
+    height: 65px;
+    padding: 10px 20px;
+    background-color: #051b31;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.background-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: clamp(260px, 30vw, 400px);
+    background-image:
+        linear-gradient(to bottom, rgba(5, 27, 49, 0.08) 35%, #051b31 100%),
+        linear-gradient(to right, rgba(5, 27, 49, 0.7), transparent 80%),
+        url("/assets/Neon Ridge Mountain Panorama.png");
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+}
+
+.background-image .content {
+    padding: 40px clamp(24px, 4vw, 60px);
+}
+
+.style-header {
+    max-width: 600px;
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.15;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #051b31;
+    width: 100%;
+    min-height: 100vh;
+}
+
+@media (max-width: 700px) {
+    .side-nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-right: 0;
+    }
+
+    .logo {
+        width: 180px;
+    }
+
+    .nav-links {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px;
+    }
+
+    .nav-links a {
+        width: auto;
+    }
+
+    .nav-links hr {
+        display: none;
+    }
+
+    .top-nav,
+    .background-image,
+    .main-content {
+        margin-left: 0;
+    }
+
+    .background-image {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-links a {
+        transition: none;
+    }
+}

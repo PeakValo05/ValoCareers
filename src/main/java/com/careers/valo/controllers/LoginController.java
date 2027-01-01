@@ -13,5 +13,10 @@ public class LoginController {
         return "login";
     }
 
+    @GetMapping("/jobs")
+    public String getJobs(Model model){
+        return "main-engine";
+    }
+
 
 }
